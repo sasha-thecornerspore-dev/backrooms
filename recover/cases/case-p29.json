@@ -18,15 +18,15 @@
         "hash": "7d20eff89571d3f86cccbf5b6db06027e0d3c15341154ea011ef1cd1d7f9febc"
       },
       "onSolveSealed": {
-        "iv": "2Ojci4HTr7oHp4FU",
-        "ct": "avOgEnFBzkUY_QdXMoY5LAy1vr1sgw9CXyQQGGvrAW7suc_vfAQBnWUImiUJmU9Mdhg3I8CqTTToHFpA9yvxzSdq-veTM9mX6CIRZb1O-taUdzQsZVsiFjEeQa9agEZE-MEv15_B_oK5yp-tARu2UmolYUIxk_GGq7TPkJu3_1X9VRB8Ywc9"
+        "iv": "p6X8_9JVQza37U-t",
+        "ct": "JilRNkkAPZQSnCi_cYOJaLv4h_hCWPRE88I5xAtiXQVExWIqzDXgYIqheYDsgtiUk8YfPVj44oyTlY2MowPFg09fqSqIKTgLg7cfLfus4QQhakVK6omJO4CQMJaphyPoqsWNUYoo6yv9OuLvUVsV_1T_R6oOebHQVI2XQfag42Y_Zs8_aE8k"
       }
     },
     {
       "id": "leak",
       "title": "ii · the leak",
       "where": "the gaps between sightings",
-      "clue": "The count from the first instrument is not zero. A perfect noclipper would leave none, so the stays are the sightings, and sightings have a rhythm or they do not. Let g₁ … gₖ be the gaps, in rooms, between consecutive stays. For a memoryless process with per-step probability p, the gaps are geometric: mean 1/p, median ln(½)/ln(1 − p), and coefficient of variation σ/μ → 1. Measured: a mean within one room of 1/p, median 113 against a geometric prediction of 104, coefficient of variation .94. The rate is the whole instrument. — READ THIS LINE AND NOTHING ELSE: p = (THE COUNT FROM THE FIRST INSTRUMENT) ÷ 12,955, AND HE SLIPS ONCE IN EVERY 1/p STEPS. WORK IT OUT AND ROUND TO A WHOLE NUMBER. — Now make sure the slips carry no message. Test for hidden periods by reducing each sighting's position modulo m for every m from 2 to 60 and taking the largest χ² per degree of freedom: m = 9 at 2.07, permutation p = .47. Test whether the sightings prefer a place in the word: initial 23, medial 44, final 19, against 18.7, 48.1 and 18.7 for a process blind to position. Test whether a sighting marks a particular letter of a hidden plaintext: for the rune EA the predicted count is 74, close to the count from the first instrument, but the fit of the positions is −127 in log-likelihood, where a true marker would score +64 ± 8 and blind chance scores −121 ± 20. Blind chance it is. So the slips are random. The 95% interval runs from 1 in 125 to 1 in 192. The authors of the record printed a square of numbers on one of their solved pages. One of its entries is 131. Another is this instrument's answer. We record that as a coincidence and do not rely on it.",
+      "clue": "The count from the first instrument is not zero. A perfect noclipper would leave none, so the stays are the sightings, and sightings have a rhythm or they do not. Let g₁ … gₖ be the gaps, in rooms, between consecutive stays. For a memoryless process with per-step probability p, the gaps are geometric: mean 1/p, median ln(½)/ln(1 − p), and coefficient of variation σ/μ → 1. Measured: a mean within one room of 1/p, median 113 against a geometric prediction of 104, coefficient of variation .94. The rate is the whole instrument. — READ THIS LINE AND NOTHING ELSE: p = (THE COUNT FROM THE FIRST INSTRUMENT) ÷ 12,955, AND HE SLIPS ONCE IN EVERY 1/p STEPS. WORK IT OUT AND ROUND TO A WHOLE NUMBER. — Now make sure the slips carry no message. Test for hidden periods by reducing each sighting's position modulo m for every m from 2 to 60 and taking the largest χ² per degree of freedom: m = 9 at 2.07, permutation p = .47. Test whether the sightings prefer a place in the word: initial 23, medial 44, final 19, against 18.7, 48.1 and 18.7 for a process blind to position. Test whether a sighting marks a particular letter of a hidden plaintext: for the rune EA the predicted count is 74, close to the count from the first instrument, but the fit of the positions is −127 in log-likelihood, where a true marker would score +64 ± 8 and blind chance scores −121 ± 20. Blind chance it is. So the slips carry no message we can find. One caution stays on the file: neighbouring gaps correlate at +.38, so a long quiet stretch tends to follow a long quiet stretch, and the rhythm is not perfectly memoryless. The exact 95% interval runs from 1 in 122 to 1 in 188. The authors of the record printed a square of numbers on one of their solved pages. One of its entries is 131. Another is this instrument's answer. We record that as a coincidence and do not rely on it.",
       "link": {
         "label": "Geometric distribution (Wikipedia)",
         "href": "https://en.wikipedia.org/wiki/Geometric_distribution"
@@ -37,8 +37,8 @@
         "hash": "0a3c9699cedc365b81fadae2de823c06fe25aa75e9532ea77c0046a419c15275"
       },
       "onSolveSealed": {
-        "iv": "K7CB2CHfhK8Y3TZJ",
-        "ct": "krI0dx77tbJpItNFPfwzvPY8lslrlovnY8EYfmWkHh8c-oHdRJHqrJ8nEnYpxZce8wUKLzEBFXVPhq22MTv10Bi9y7fi9ZjhwEll-MHYFLHOrJRcQF_1uLtm5aIrNDbZM-TyPmAVnuuNXiKpiUNeNdE-YysHajplOE263pql06l0fjPxDKdJzZkORCwKB1vROWSXFhRVUw"
+        "iv": "-Cpb7B8w2PdBDQVl",
+        "ct": "pt_XVCr8fZIeDZIJBmGxTkl_TyYPJdZmhfC7JSIloINK7TKUual6KweTIp4kOz77DXDmP4xF9GAeZHzGRjtv-O0bJF8yHop5QTDp-KTTZJl6xua4MrZaU5hR5nO11lVdiq9JZ7YVpw1xQrsc64m2Wb0hs_nG2rTzXOMG5TbvZkc1J5pSgb7WXpAvyk7akoUiNOZtr9DFPA"
       }
     },
     {
@@ -56,8 +56,8 @@
         "hash": "3cc8c37f5497d3398148f0626cd24b74a5dc3fe4d35d666c3e1191289406e643"
       },
       "onSolveSealed": {
-        "iv": "-K3nCkAlAGP_SCCa",
-        "ct": "p-lhOOCHeC8LHr0ADM74z8Sx-xj2m8EcowS15EUsp_FcOPJQ30RknmYEEc8zEFEcz9SeP6tcXfMOEFwi5fh_x-qX0rioIOVbrLjobqZPzGDsvstqKFF5QqFCTsSE9eNrROIp9Po7ObxcIYmaKf9ra_9x9j8UOu6MbjBaXUqvPegxBmvW9-GR1uLmUAn-HbF6hIZK1hDfQQ"
+        "iv": "WSMOCKhsbkAUZ0XF",
+        "ct": "cxOFQmxT3O0lkRPTbtsyl6x8abQ2kKocCx8fo_84sSu3mvQVVG55tZZZ-G-V_kjPNhC-GE1cj3jD1yPbS65tMu9gZ2hp2ksjfP7Dd_YV5wuD9mFwL3mAR2KKxNdu6pJJNiwIWziUmvhRwj3PDioG2S91wfVzJHG3_HzJ0xpiKCuzJxNzwthsyOqWNGqTL-ZuO3tQ7Pey9A"
       }
     },
     {
@@ -75,14 +75,14 @@
         "hash": "7257649eaae9f92f2d1324454031505a5344dc6f371e263cee51283a5233d857"
       },
       "onSolveSealed": {
-        "iv": "Ish9mVDUQulzrrcg",
-        "ct": "LLyPciBz5R_yUsJQpbPEWcmRMy_55yhg9Q9U2HdqPMx5Sy4L4fm7j9blIJCO8MvcueylR3YA6y7lAO4XOpYfEdT79mngTJkBzp5F_9AXo9vgGJ8QK-00aOfvo55W0GMh6TjBGVzmASWf4FBgZXgVbO8VlDOEXlnk9D3xHuqMqY_am8DCbAXKn038KCnOlVPmL_lxm3t1H-UGPgkJ9Aif3StCS2t8AX4lj6CA6PpU4WFeE5YK_eqNr2Kg9jKTu1F25eA89rWmHY9XW0KxyxoYnqZTAzR7Qbl93gENggw"
+        "iv": "5EphZFrjKSYuXa2O",
+        "ct": "GJeCu-K_chNs9CXt7g3xzJJAzOjPDEPoOx7TwmQbCXNW7jQxQpLM-o1sPY3iSufeZfg0kIQxwpQJ8tXNWWsh7geVNf6c-Mosk9-8hvjr2KGgfJ9q5CWpa9bBL2V45_lyF2XvGe0brTzEPQEEDmwAFpAQutCEvn2HG88Ns-h4dSLC7YsO-GqNRQBZp_bivcvR59PkGkRIsvCe2U-eXzb5DvkyITEpCXQxPhmqZ5OvwUd_Wt-ScD86vHSt1hDahzijbJHOkN9P5eSIwB6VMn1GGGf9ca8Zv-RmNa5EAeU"
       }
     }
   ],
   "seal": 1,
   "rewardSealed": {
-    "iv": "AyZIq0ci_Is0_5hO",
-    "ct": "hFmE6KA7Y0bypzASdbOLseHfVoQfI6QtjgC0qmq8hgGn3hvecOAQkGyS3rbEiTZAUpHzJUvputXY-fv2wgfcZNeC_lRpVol96L03gq6geyaaibbGN9fsdDi6xMVqLyaS96405uBqrfOOioOlwOnAaSJDOChLcNIDL0CJtlvZSGTqOM7jeZtAII2dwAgHZCmbK8rCGjOZSBxBksD97gndCCxs5KGN_-OZH0DEW4c0iTcQPLbm57LwxcqpUKE6P3DV6phD1oIwhvfZYz23snWyk60I2mKG4lIWOCUMQaF0I55B1D1iixaMDr5DMrKLnKrLAyRc8pCmexjf2vAAhnaMbATmaTVbDocadJj6ww-g1daU8j298NYHP2uqRE0JRHYYW-Ukyzo6-yJDrT_BnfwQ_ZU4CR6jZhsBPz_qbOJWeLUZ2tQbH64PlnUDzUnTKer8rt9EUECZk2M1W9w_flqYH7n4AJem6ZzJbjk90U22kN_sihAiLiZNA-8NySD2syQAdJrs0UBkCHQzW6ci-CC55a-zqovu63-c115BgLOoyOFualoyFb5U-KoXr0ZbokmAtV_nfp83ETbza1Awpn2ZlLdy7Z1Ti5r-wnZttdcNt66SsZyKDL00B6Pl8c4I-BTtTnw_eEhOL9BfYVBAmBkLCbwhDQBzOgA2Y70frAGgCcJnPi0tgWmWewP-8vgSkyDd9g2qoeBhOmSpmxyqfKfPsMHPL4U966cJYpli7CwxDdouyqciLLD1KvAvhZtYfnxVjaW01BNh6PEFgf6ezEuQIjWiWcl_ADAkq6Xov2_DCXrku_O0kDnpy4t7Xil3Kc7iVdpjo9_prF-mXcDYMeZP98z1W5HlYeWlBZzZ8Z-5-L4Uv_OVq1fe7iKTa0HG1d7pJseo3ZAwrnXOfUmOqqiHzAAq_58KRaeBgVG1bgLoaUdzLWUhEMvKVvTgO2mu2ud4FaPZofELxBZWSeirQSECYiBrTKvBzTMXP_yRBW07wXnVoc0GaUd5GM-XmoAVcTWrysykfYQaO5UaxV6Vm_VWMiGlz9GNVKfjGWDKHnZ6q2l8kN_xghvjyekPzrFweZHhkVbKypvS5LVvZAR5zEIeRI8Oro9LsOCegrySGwAhVKKTXiGbnXdaLo8zs3e6dZxZmq_jHD2IhDD2wlpvoSwuWqFVCNTz7y2ClFrIpc7YvvwowXeiVr4eD1xFfTRJW8Nnrn7bUCCFp2QgtDtRxaNWoSM3lx-Earbv_GS-ASXb53V-P80eciPbbXSm7bmHUka3_U0lWOjzuinMd2G3pG4xBuqx8rsizS_2JsfF2fYqaKT-AiCy_nmGR2J5o7NQcjIziIN6z5qesmealb-PudilwgVhTXeD5jzClpytRBNvPELPcgHr_m97vNodnbxFF9TC3Qta-uJn5BRTJbr4YFpkzQk9t25sIrdZ5x-_5d85abHKXjLGKd8p8pgxwGlItr401YmZixcuFPLFYftgOHLlaXzkvU3weDPI5UeWmozd6_uCxpAaJxVtcvpQlPHhrn9QGMaHtzqRCGnkFRJF"
+    "iv": "ZSrf8jVQMxRhHgo_",
+    "ct": "BP7m9obe-rmtVCDRNf3bc87wA9LDtocBWlcgud_NNiHEJ6L6_A4ArrGzCHbKtK8W9_97hE_kF68EO8L_u8ISzSC3QwJABMV-mYJIfwGzcKYzWppzIXr9IGzCcQA_MjLBGzFJXjhDUMqHupiH7VrH5FCWbGyDCUuD7fYKzeRYR6TINOlgue3tCzakShwUOp1OqVJl-uHpzgXV2CwHwWVTnk4JvvvbMTjm-UqmtrPaSlLS222Jr7yKXZlgVBouTthspxCmX0HWgccblPAp2Mx4aBBNb6CGcllb8hQ3yhNY75AN8yTXsSotzZQ7LWLH4lOCJh_crmmsoEogxKMLX7vdkkdsry6HZz3KyALqcC76IL-3FgmZ4oAxDzZ4VXG4FQl_kdx6OUAaBs0EdA4lv4sHp6W9DfM8ITfbop4w3A9pzUGK95Tfryccx0DqJ1ehWtbQ8G4dooa6ErkXwvdD7k2egWdyFCMJUyK9WUZ52TCrGLfCYGCr4QD1KdMV3qv4Hvzgd8Pdzgb_ODMq_H_yIU_X3VHrBcXZat0HbpwoveTqSErXdxdhmi9xlNfpyxZ4VJ-4PI_Irs0UTdUz03JEzmKv4lH0fCGk0m4RsfrRb7DaZmOCG8bWVcFCpO0DOka9CW4DK53QKFzWuPaq59ob7lLLZOM2b1JZwieyFFuLeqmon-wSs-myvipt5TgmeL8FKFIpvhbKkUJgFJPTD3JZ3feDr_C1lqe5u321Eq_C3ght9HiL2-fDB87ci1HEzEyIcE0R8iYcD_CrgU8u4RQ1maTKNndhYr_QN1VQGj7C2VXEK3rVzd8BQvZMude41_ZvO8V9UCIvb6DhdWliuDo_w1WENAldGH1mO9MjnPaIiWGn4-PJuLpbH9JuPTiI_CtuqqT3gmZWM06I1rpnH2A4nEV8Qzz_EsQ9ZCq_2znVaEYCi5eY_EjUGIaiYVXvYVXAM8xeKKXvJczWURAAFHL5NvtGoxXWnO1Vb8maRXMJsGx4Yp8A7M7oFStVZdbmiavWqNjJcKEJyE8Pks-yRQu39_fmnvx90wrKJcKPpFVBpm76jfR6wnR07sCDKdMaw8dpAgEYu32ETJZU-Jve5lsuXQimibuZMc6VKOvvckGBADNIu7AVMTbTA0cSNLnC7pzZNBKLQspy0l5yCj_H4ptBd8-uKPQaJOqfAd8_n3i-IKTsDyYDa8f5eMjfj5UHO3SNImjlS7AyNzwG_fuR9qk11SYVrgPcErgO0xi58E5YLwoARVMrGpMesndHmlPWC-kisv7g4pKQm-KhYw1qxgSeLr2sBL33jcxO2w57QnJ2VoriHU7WeW01gTQLjuTrjoTV0cKKy11Am534vmnYuxkH5NPQl1A3xYOXrzcuhTSNSiMhojjsiO_-8CYyRlHKBGWlDB9CUzYJPBKK8Fdn2otJLa1PZDprwPuqH7S9onJjzFlGg3vE3E_8vI1-D-c__gFLbX03IQTxGVBt-25WXrfSOpXQEsmBnq80XSJQ_8DyM-KFvpctTNee0a7pgySRUvfbwFwpdm5WM_6sR7nqYorv"
   }
 }
