@@ -1,6 +1,20 @@
 {
   "cases": [
     {
+      "id": "case-e86",
+      "code": "CASE E-86",
+      "title": "the man who walks",
+      "blurb": "P-29 was handed a subject with no place. This is the place. The ground never moved; every number the System put on it did.",
+      "surfaced": "2026-12-07",
+      "stations": [
+        "remedy",
+        "ground",
+        "gift",
+        "edge",
+        "difference"
+      ]
+    },
+    {
       "id": "case-p29",
       "code": "CASE P-29",
       "title": "the walk that never stands still",

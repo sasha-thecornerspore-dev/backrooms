@@ -1,0 +1,111 @@
+{
+  "id": "case-e86",
+  "title": "CASE E-86 — the man who walks",
+  "intro": "CASE P-29 closed with nowhere to put a man. Field Recovery was handed a subject and no place; the last instrument in that file pointed at nothing at all. Subject here is the subject of P-29. Same man, not a man like him — and this is the place.\n\nThe referral names a ground in this city and a number on a door. We hold the number. We will not print it, because a printed number sends a reader to a doorway that stopped answering to it, and the doorway is somebody's. Nobody refiled the man when the numbers were reissued, so this office now carries two of him and no way to say which is which.\n\nOne of this subject's forms works the water, and the record is blunt about what it does with a man like that. The city directory of the eighteen-eighties gives a mariner a house number like anybody else; it keeps no column for the sea. That is the System's arithmetic in one line — it does not record where a man is, it records where to send the paperwork.\n\nFive instruments. The first asks which book can turn an old number back into a door. The four after it go to the ground itself — what it was called before anything was numbered, when it stopped being somebody’s, where the city says it stops now, and how much of it the record has quietly stopped counting.",
+  "stations": [
+    {
+      "id": "remedy",
+      "title": "i · the remedy",
+      "where": "the public record · the city archive's own research notes",
+      "clue": "Start where a clerk would start: the city archive’s page on the geography of Baltimore, the one that tells a researcher how to trace an address that will not resolve.\n\nIt gives the warning first — street names and numbers have both changed over the years — and then it lists what to consult. The list is short. One entry is a handbook of practical points for conveyancers. One is a volume of council proceedings setting out changes of street NAME. One is a guide, taken from the city directory, to the renumbering itself.\n\nThe referral in this file carries a number, not a name. Only one entry on that list can turn that number back into a door.\n\nFile the year the archive prints beside that entry.",
+      "link": {
+        "label": "Baltimore City Archives — the geography of Baltimore City, sources (archived copy)",
+        "href": "https://web.archive.org/web/20260124113100/https://msa.maryland.gov/bca/research-at-the-baltimore-city-archives/the-geography-of-baltimore-city-sources/"
+      },
+      "prompt": "digits only: the year of the one listed source that resolves a number",
+      "gate": {
+        "type": "sha256",
+        "hash": "baab227674abef43a9eed459718ac6bf3ef0d2512b03b98b6e7c9dfaa39fa912"
+      },
+      "onSolveSealed": {
+        "iv": "iNFISHrBplLZ5VFd",
+        "ct": "ii21Ak0IkcaQJ0mBd3eZTOO8WMWtxcqKPBpvG56Z5CWM6CcTEaof8iwyU6SeGUbVx2ebph6C0yXrA3WjwDormqyqIW3_J1zj0LzK_iGqaurztpqCLcKVewi3EFwD64N4vchsZPZLvJGF67ztete0pJwR2Zm0fj57KS3yfP-jrjBzhgBassWnjezERc5kFkuk2DvmgYR51ETcFuINPIJeT1LvQetvWkJ6h2rA7k1LUWuLzjW7JtQ0llwam8a_Zq6qUOubUE2893KQ5UUQU41RDotjkB2A642L3bhaQ-o_apaJ85J2ljDrKD6sWmWtHUjc9r07W6V0pyXb5X7ZoXHH55YdjkMp1uzwdT9fT2NQHneJXRQV0ZbSyILzhoyUSZiVsa8aq1AxUhfFasiQbpbtWwG1Oc-bUQLCFNyuztcwhKSL5Zrzlc6ACmqmEd1R3Es"
+      }
+    },
+    {
+      "id": "ground",
+      "title": "ii · the ground",
+      "where": "the public record · the encyclopedia entry for the neighbourhood",
+      "clue": "The ground the referral points at is a neighbourhood now. Read its entry and go back past the rowhouses to the first thing anybody called it.\n\nA Dutch merchant came to Baltimore when the Revolutionary War ended and established an estate outside the city, with gardens and fruit orchards. The neighbourhood is named after that estate. But the entry does not spell the estate and the neighbourhood the same way, and they are not the same string of letters.\n\nEvery index in this story is a machine for matching letters. Give it the wrong letters and it returns nothing, however right you are about the place.\n\nFile the estate’s name, spelled as the entry spells it, not as the neighbourhood spells it.",
+      "link": {
+        "label": "Harlem Park, Baltimore — Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore",
+        "archive": "https://web.archive.org/web/20251010055523/https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore"
+      },
+      "prompt": "one word: the estate’s name, spelled as the record spells it",
+      "gate": {
+        "type": "sha256",
+        "hash": "7d7e6ee2eec12b22c5589b2fca7b31926388f21ace65b481e016202711c0cd67"
+      },
+      "onSolveSealed": {
+        "iv": "N0r2Hp5RHM7u0e_z",
+        "ct": "533QppWMcqRW7_Plt-IAaTweuPUAwGUKqJ8rkYrKH26Cql19-Y8VQwvCI5S8DkQKls8a5omWwmH7lhh5gD3VvKdTh1GbqUOeHQaLn0DHACC1rR56Gkf2ojJ3TqfeoMSYdwkGqf_8S1Ywgaehk0i625GTyxhEPByrv68A3DrCzJDXTVhFW94mj_DBmF0yQkmVXCWv9cql8qu5eWoeKBdOmEMI1u6jyF9YQxlQWuYggASY-ghKg-Z_TKh6XMDskUgqB4u0wEoCN7xhLeX9yCIP4groaBgpO9e8dhT5l_cstDclbb3U1jSiNiUTdEBZGazbcNKAsZY8-_Dg0nWaarx1MZ5M87X25vgECWf6Q7JblkYtzW4P6OzPORtoCoqKL3tfKXoBZblxfsP2qTDRE0RgtP4M9eKUpNBMEz8t_I73kKmw1Qy_1H1WAI6uUTkAF7ij"
+      }
+    },
+    {
+      "id": "gift",
+      "title": "iii · the gift",
+      "where": "the public record · the same entry, read forward",
+      "clue": "Stay in the entry and read its history forward.\n\nThe estate passed to the son of a prosperous local merchant, who took it over early in the nineteenth century. Twice, ground out here went to the city. The first gift he made himself, with nearby property-owners, and it made a public square a few blocks to the northwest; the entry dates that one, and it is not the gift this instrument wants.\n\nThe second gift came after his death. His heirs handed the city a portion of his own estate, and that gift is what made the square this neighbourhood takes its name from.\n\nFile the year of the second gift.",
+      "link": {
+        "label": "Harlem Park, Baltimore — Wikipedia (History)",
+        "href": "https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore",
+        "archive": "https://web.archive.org/web/20251010055523/https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore"
+      },
+      "prompt": "digits only: the year the heirs’ gift formed the square",
+      "gate": {
+        "type": "sha256",
+        "hash": "645473016316c34c849198d3f7e92dcc69197f06f0924fc8debb11d88927c477"
+      },
+      "onSolveSealed": {
+        "iv": "Ziayi2EMV4KgUDoo",
+        "ct": "F-4i_bGrBaRrDFC_R942ABUede6RYU__TLQOWE4HtQXyzIx9i1GD376ZqybNZxXDkyFKGhqix_UvUf70G9Ll7McUJzRScPjSIGZDxL_LJGCde-MgAKtzQBl6Btx32LjZCfRjzWrwuHfS2bInI3XTdKCWjkFdGSZi8keCA_Ny2F9YheWf9PVTVtgwk9_IslObfcnRNZ_r5xiP6PXwtCxYVP-xvqk7BadJJgqmS6OoO-36A_VIrKVIpcJUlqHMW3ZFnG5292dA9UiI49BSISUS75DJnIwW0jdFqwQQUzYW32awg2WJn0rcVfuiZ8tiGstsTvhlVvaCiz8u2Gu0Py5ZwZIla7EayRS5AxSN0AsGJaBUUNgOAzxou9FmB_Ebz0DdGVNPtstFDWxJ4Fk91GK-oWUpvhJgJBxKZkHuJmA"
+      }
+    },
+    {
+      "id": "edge",
+      "title": "iv · the edge",
+      "where": "the public record · the limits as the city draws them now",
+      "clue": "The entry opens by fixing the ground’s limits, and it spends one name on each side: a street closing it to the north, an avenue to the west, a route to the south, and one more name closing it to the east.\n\nThe referral put the subject on the east side. Take the east.\n\nFile the bare name that closes that side — not the compass word standing in front of it, and not the kind of way standing after it.",
+      "link": {
+        "label": "Harlem Park, Baltimore — Wikipedia (limits)",
+        "href": "https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore",
+        "archive": "https://web.archive.org/web/20251010055523/https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore"
+      },
+      "prompt": "one word: the name closing the ground’s eastern limit, bare",
+      "gate": {
+        "type": "sha256",
+        "hash": "ab7e9f396909fef87884b72c7641e5780e2e22bf434f4e5b8c7511f3497cff5b"
+      },
+      "onSolveSealed": {
+        "iv": "GjRHOKKGKFgSCdI5",
+        "ct": "jXsWdjJCjmvEZvZn1V_J4gTLSWOzwsfTz99hpgNy9-TB4kIaTXqtGLEN70-BUX7Pnq0-2QJEN--hWifjc1zc18Q5TbjmZgWP2UB_oHfbcTlbP-_7P-pCoYvfkO3ObdW_P3_gWAz9jxACP1P0jSc5dJWgBGZ-lAZVMtJhmSOMZXznQ3aWd-Q0oe3HNMUkBzhu_qYOS5E-VkbibH8PY7wV7aDx8stM5ON6cm5CB37cCc1vlCFQbh5-bkQvuvAL1p4CV_0MMVnEf5qQWq0VRtxR8m8KsU2ylGZZSi5B1iD2JDfSDytupEx0so-j8_qzTGpybLGwxhlizKrEV_JfD0Sr9kLJZOHlIo5eiAhxdnfupMeGb99f_ur4KIojjbBePcxJWzr5J6BgBXYenvFLW91FrGX9wLnU"
+      }
+    },
+    {
+      "id": "difference",
+      "title": "v · the difference",
+      "where": "the public record · the same entry, two censuses",
+      "clue": "Last instrument. The entry carries two censuses, ten years apart, and both times the record counts the dwellings.\n\nAt the earlier count this ground held 2,648 housing units. At the later one it held 1,788. The entry prints both totals, and prints how many of each were lived in and how many stood empty. It does not print the one figure this office needs.\n\n— THIS IS THE EQUATION. TAKE THE EARLIER TOTAL OF DWELLINGS AND SUBTRACT THE LATER ONE. WORK IT OUT. —\n\nThat remainder is the part of this ground the record counted once and does not count now. Not empty. Uncounted.",
+      "link": {
+        "label": "Harlem Park, Baltimore — Wikipedia (Demographics)",
+        "href": "https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore",
+        "archive": "https://web.archive.org/web/20251010055523/https://en.wikipedia.org/wiki/Harlem_Park,_Baltimore"
+      },
+      "prompt": "digits only: the earlier total of dwellings less the later one",
+      "gate": {
+        "type": "sha256",
+        "hash": "60d08e2ac33910e6e99fd231e024c1e27689af43c8b5681ad9074aa54680bde5"
+      },
+      "onSolveSealed": {
+        "iv": "79Z06W7GkLyX0dLe",
+        "ct": "x2_Tn1qP3hzCGAmNCE-pzdLN8QVdNHm2bJ18RdejiuQ0dnd7iaRvyiJulyJZ_r5ZuaiGNpqOPuNT2jBsqOzr7cTWEpubvAE7IBhw-bVfpulM0Lhgdnzy4qNf-eE39fnDz_dt-w2oDzBGnoru9aIn0tOWtZZQJFJLB052rUQnCzJUDJqMANGwtdFURZ7dlv8ezozFv5SZTzo1yZ8z6VIihLxS73hptNflIVKeIvoZbVjLPKBvYHE1jFxL8b5jcCNNtgjGVx3Nt4EaQ5Xq24HlieyFRS6YpbSwhz1CU-em0GTeYBmvwbXjFz1B_XkvBt5J5DwDEoatvq8FYG6hvfwKzncMDAIteVXRRCy58HKOCSEpmePXMY9LeHH6PV49SWP4vg"
+      }
+    }
+  ],
+  "seal": 1,
+  "rewardSealed": {
+    "iv": "Y5t8Ie79bZ7FFkET",
+    "ct": "0ABImV1M5tciRwRTJaI9zL-LxyubH9mHXOtJ9mfm0FOdh9qltZNJkM_5bVSg40QefuHdCfK-KSjf7lghRL2Z2iPXkZB6oQPTU7wN2Nm4ni3oxtmrMuOhsYBuhJ9re-Nup794xgExvmlMzYxdeeAfZIfEoYudBbJyIvyacJQBZlmcRiBieuult0vd5Rw-83DWGH7jfus8OZpc6FPXMxPbRnkjoUNjLjGUIooeeEc-vhbcokjg6oLbK9BaiK-7cQjkbgZ0hvElhvtc7gVVXGMQNoX_9CErhHajR5UFNWBDT8ikrrUFIP_SCcq676xzJMgsGcfRwCcvPbSjYUqJTLFieKkf7Ax6EYv440dGYTjgitYCSAAX3Krdgk8XsU3kcavZpJeo_Pgpy2yRHh5n_zSjEc0w2iEKn6nGr-vi5adbUymw9Zd70jgcFxrNNgYhF8cdI2mLiaEN8VlqftZpc5znh_l4a8_NbxezhC36xc9xdyCt3vOPhnteW_sfEAYS0UU7vITv8pRHsttGInu6-0cmYJlDVgSiSxu8M4VB5kYmnixwyxLvkxsbfU_eioeos0HKIaMsOjiUFi4y97OVPuJD0wXPDvvCbRy8ijwWhMEdL7612Xmsw_tlUK7HYydoUoQNSw2JvB9PluoOY5IBE64rYWLnsppp7zBXZ6qP13t3U4Xy-a8xMGTzdTVpTb2dE0PqaFBRP7tXJ-0uSYKxjD9scDAr7dIXiYVEEjAcLQF3nCQ_5vRuy1HG7X2UwpdQJs7HoLB6WG0inGuU-5woi2M2XhOu3lC9l89Sou0Id3QKdMAtrBiuL2XcL7Sr2SNIcTQH9tkw_NUZIMRlrDHGSG1I2Bh1dNqEtnRLjTRHWNus06-OMaDHdI54lfwjjlsEELnFqeGkxG0SZMglQILWRbpItu5r0z5SC55k-XiBPKVfatts_iyvOs3t2p3s2EvCn0GpGMQwC9cGW8Lp38AQz7YgYAZvAlT1DfJ353n9FObwoFtJqNeotWmXo8-n3NYjtMtkAVbQW7djM3lqkr0gSBfq3PyXtZ1N99AZekeLRV2GmWwAXoAbzl6Uu0E-3E-RDrv8nq7HWAH0BsMvjM_qLwHR1qqnwaCDeForDcqlQJppZGQHcs-MHptEN8DxGxyCV5qxfXTKdTA6XNflAt7SKvdxntOvUlxTXAIZ1gicAFnuZ0E5Xb9F-e9rkuwNFC2e9xob40fUJF9VGnMGEBFfAkhXcmPTHm6eMNZxH5KXAG-7EzryxkImiX7zEi00DUHjwOrWGTpqqb38SPcKqsh0Vodq2rjbP0fCMMlBXBJMXqh4imUPLsiEk9H09iRSIA1JbdUnQdUJ6K6U3dRFB9mH8YYhutXvcG9vvqmeeYbv7--C4nYm3kiTDuc0bKaZu-QfwAVZIPz0vvqgEu0phdxLnpaQ63ZcuvGqK4E6EW0VajLqiKBmR-VIpPM4NhduTjY7VJdp7a6ILIBG48bEHrrv1QJxZIip1BwjyEDpU69bZ3CjNAt3WXWCMY5tErZNrIvZ3g2ngMrspjBc07iNziFDVnO13VifrLDNF1_wmMyYSayAQ9gyzVthrM46128DiAXXS0Jsq47vv8ASD8bP3RD9dGFNGda4GMtWcX3an11gtL_z4ilMnsgAgGHV7aKDP1Gpyvm-LB2YWlpszseMaDshF2L-gD-OrIyJlZF3En_vjhW3gkV8G3OOm4kWT9c1S16voDF0JvHqQoPk8h48DPcn1ZnVBVXFJEcgKv7ntOTrxsdudipOH7rZyd_6GW9y8KZVVJivOR7Ohs96Jl0cVG2D9GqK2SweGxeS7oS5_OmeMCVZFkfzfzozlnkcfQG44hiIXq7TLcYnp-zcpJ6rQeNRLL7KxLyar-y8UwWRaZOrJinXw4eWYxhKVWOYT6KLLbmBJ67meo2JMruTKuiflmzbtn2CxordE9gf56kFUCwUCFgLyYe65nSHrv3MhkU7bLPJ6km5108JKoJ0gLci_jzMFWGYca0P4J-1YphHqlJMZJ2SAiny_bsZN7HujJnWelJJF3HxNarzd1Kxsxs1ZJP17G3logvEslcyxBdqNHOoxWRR2USc6zUGNwLpSqIC0GeQqVgvDaPwmWdEJvfv0IKtbZbLdeM6byQJM6ws2WrxsAJdHCGBRQmop7c4OgZueWLR-6pUZ7w5ZNwArDMSNgCa0kktLzLdx9h1cVnWNJClj9BYM6DOA7PECJHMPp_u4ZFt9E-ROj_mvPUrh1bAZzo-Dc_DAqx5Sn0EHaoIKoGV1K6fHjOoh7jr7PXjTTaDtxgwGXRDIjjWGTxWtetqCtb_YX7Je4iXafbD6RGT4YLq5ILLN-KUdvZey5TkLeYoD5WgjGWmsrB90xebzgy6hEJQq99M31GpZ0MrPb9xJQmXegeUOrIVVUHdTbbNN0YydxzuCbt4UqUvFrWZkHFuwgaNjZMX95KxeucLnXRIF5Vgeh3oDAv9nmlQfqtWt68t4gleXbp1gZQqHyk8LItW8diERUxzZP3EjCK1VRu7Mn21edQ2o_VUB0Sb7fn87PHQtQs_tOFrfLvXzCV8TZXARjgG_8zpfxPgZu44YSLt23hhrNthq3O3uElRUNjlXD2If5HklVoBv3_T-u3DpO6yw3cl-JZ7xE22JcA_Q3W2XYmxy7Gcnp49qUaI-ezAzdB5DjDW9-WhHWuYE8PKq2t2JOzjpbWxMttZPBB0BXV35SV7Q7OCWwKRFtCUerLskDIPU7fC0R1G-9UuDlJfgviz9cH9FNP6CBLSmSpCoUVcSqRjgMCpnSQOKm_YEm8OtiwQa6GD_0y3d21xriAYh-cZcpA-vtIwg9jB1c5AW9Vd6i3I9RZiOQbP4Js4IA-GTM0nzeCxIU27QY14_S8z7qDWCyHWTR-Sk9sDYPuQ_1lze0HIm_QfPHPCq3NniNfgmbF9UQtkWWMcOxE4PreE6uh6ZCCdlpUdOE1o68zqLc_TAkaDsvZga3wrA2L4_-3xIdVuOIPp6u2C0Tbxl-j-ktwh8iWUTB24U8Lc8I4R6CVvYlOs9LYDRzBKUEDzudAhmFO7qD5JZ8WfUXRj1DJHeyMiCUvVshPlm9_hQO_foTcleuh9l4U87JrdOBZWd7ocJ4pd9Wb8Te3_nGRbfmK_vttE7oTKXSXHq0IOpjmqalN2zN5QOoSSpOkdScgczHspmE3EvUbPHoeFilCMsF85TzjFW5rJg5xsJjhV8zC1JaCx4_coziTl0-ZL9ZzS47sz2kaLiHs5s8MbI4rLLXoSSkWmIW3bgMnTQGuBFr-WIrXCWkR0QTbVH7emQqM4YlNftXET5gz6-KRBtKM7fjkg_d2_toZ5WwuzWykKHFVJfs7uFvLRANs36jPLAwCRdWt3QoPkz3QARgm7a7clikxSeVcUn_al51HgH9QAhxZMuS9JlhX0vm7Eqrt1Qo5PXdBQav6EFpK6yHydSKzMO_561M64AYiJa-4a91DQGZTxZF1-LYWBK06CPS0LDBDWxYNKLiOh1D4AKu-1EFw6iZi3LJfX2uW-T6gBwOlUyulRMuITiLTJwrS6v3_yCQl2hiOpdoO3RVhxUJTeg2OK-nRDSZcLDyeUm8ya8ZjDgU_-H9mjxXm0LzbXoQZ89JoRU3IuRQeTvZyPZikj6Okjjp-0a1VvQRo3Csbhx-48QKE9nDlpUW7fpAjKtyd8BoxE1Y0zjZY4-jirU89ae2J_LIMMq-c3mo07eLUbLl5SZJ6fPE3SpI5HOJIXyxFtSEdqMUtdq8eC1BeqFnnU050a6ALq_DdTIIioIO-znAvXCs3iVmyXJPBW7CabJkORNhrx4LNko19TdjTJh_dru3OlMlyac8TcQVD7wXVcS2PTOQ9wOIJHfHdi_FBZmIfScOlGKD_SIHGq_e1uFSwKnf1FqWP3OeqT7kpE_NPxLlPBlCa9nGMC7PdVhjSGx44LARHr2zGeMTOgjvi56MQ-twuV4Nx4OypGV6TvPQGS8Wiahgn5Vy_3n8m6PeXZJh_7nqcBLJvB6dO44-0bee6pGFMCehsAZL8D835EOkCz_59nGQJMQ0WVudO6tjKOoEjQ8eXHjTB0HGJDKt5Y_6q-5PvupEvIUF-vInAN-PuLeSuTF0wW3c1CMBKLCkLJT0yIuR4vtxVwTFbRuLowCCPtklBOcwWtdbTr8ChzndniWqeVrWr1yOLmqsaGiyvmBJ3LecScHMZXxaaUQxA5L4uFCv2B6krp9FF0a3DvrjiWm7oP_CKysMfF6UDM6b927MP6uxtKGMJe9pNxycvFu56EAvZAEkirGmIzrGTtWUzIpVbSV8olnB0eOp7h-XoouUrnzjuyrZRxUMxnGOq-nZRCGt0nBzMOqAw_eccqsL62cPqZIlIfvsiJc1nLUTrMosbmPvgKK3uhvS8TbgTXR0ZA4gFtvje7uTV92u_tY_TNTXbQYDNptYp89lMqqbjJrZ6bMYIm_C2irZDHunUeN9nlrS0qfg4vddSTM3eTnburiWCwEOuMIAM9HoU0DIT7Vx2TjiZs67x4gaWRRHL-8ek5InBGY1NaiETENpEn-9mtFDGZu43JBYBafIs2cuMJUVaOt6aK17ylFgq76GBywgxy3IGllAAQlX5uXxf3v28XfOuS7DfOUA_17mdzpFs1JV0x8Z8vGph_7Pxe1Jsj9ezbkwBdiH_Vn4NRr_AuhveDCAyV2XtD2RmBvLv6j4OmTWPcog423gRMTqpc02KjOwXpmBuUUys_EOp6qeEaq2RwP5iT385U1C0SY4AIYuvymi5e4UM7VJ4BUy6gMEks7lV_mRdxcJOrUCd8es2uzwhtjU_2Pwpwt9THj6JfnUYqpSRgtIRqJgbmg9tSqxAIRlQMstdmZEJKJJzYTcK31FR7U9Y-Za9ngphcpw2GAoODMYVGoU-7XNphHhY-1omCYtg3qc15UtK688h7t02Hlo2gcdOK8H4hhDEFPGlmGT0VVnN3RJowhRbeKnf3BJkxrjlROKqTGFhqBQrNJchE0tfltKr-SHWXVRVEBLyG-9PqLjDGJJ2KwhJnw8pUMjyqMEgA5jXil8ZWr7yxJ7dow37jrl9G5Nj_ephaCovcpulkxttOh7uFVWPH8jDdXBBQrrCOavw3otLYpQTfPawpNJP9X6e6DuNhN3Iqw06A7-A26W7SwNI13gVzmRrn7Dny26XofTXz5w9w3oAqgMJnd7NtEZ2ZLqkK_W2Rpz60uJzDlqUqOOu3UyIw1em9Gcx9i9Q_6a1DpTTfsjCta4kjwJmoFnPN225uVFZ9_BuIrFetBHdghq_n6z4Z4G6EX2QlFYZXbHY_2HqW7XiGNwnN0jRi4tLoxyBRJwRR5UzYTg_uwbq3HAWXLVtcwYn6sPl5BahzMsPtZYqJUhdxrbgsrrQuqBTDhMviM5BtrYybU0daHyUzXRD2s6uSXV-W5J-03Wbt0vG09dDUA-FXXZ-C5sHlSRNr5TFeZG-U4JnLpjApvmrGXZVOE7jPNf6mK5GqrRl7cilGBuXjVMm_aOKVVW6WKGJctZFcrE_KJdDe5yq4pqxFPfGB12z5sBjLGoJTy-0hOAWE8vAVQjPFDIG6iC7oxVBi6hYuYeuIl3_BGIuxFeVpiQy-jpW8nrWdreagK1PW9nMNa5Ol5pA4L26kFr7h2JV8x1BdJF8Oeau-o8g8Yk3bomo6x4HlqjVFnZ5r4u4QHasgEoeCJMAVii2JYOm9ZyfK1577D3AvWVVGXitwIXIEA95ayejkYZgRFb7VRZ31y_8v1LK6l9ZjGfCsAiCA0O8jtCZWcAEeU8SaBosEp5slMGmaUX5wgnDVPAXgE7ScRh5VEv6tVgldF1DiDGHsAFykvdv-J6Q3iV-_pO3RHNR9_ACI_ZN1rsSyUBanhm7GqEOlUrVThVXJyKT878oKyz7fZn7s23FQ6-zGtKC_Btpnd9iJ3GdnBQOyGu9E1VPTxdeOuzu7OVM58PzHtROXzVMS0apvnQ_rT0pJlIpyclyOT6p5Ffc8daEcCMhG3ddz1TwcJoMCm_8b35ngOOaReO3iIO_1ueHDldtRQzXxuQPRZLc6vYPNeZeZWJfjh-GxZc8XltPJ5SJNJU7AP_NuXay2K62tuABCStmMvQrRTIex9aQQdkfipVfSEX_AGyDxADnkK0f-uYDbG9dCN4u81bVHorrEzGuZx11OGqe-6mJsBqvdKWLYRVfphBL1smxHvqdJbBi3RFi9kAkx9-V20n9wCKOkrfEQKoBRwydvRfh8ef93zLIp7u82AJwGstE-DzhwwoDUdxHftcSBbmD0ouk70EXl1bud5-J7TOnHEWoDk9H8xaBr95kaODyuqD_IERkK64_-4GFiXTiNvxRHTLLqEI_wcKgYIXeInxHAvUsdfTXPn8vhxCtz7QIz22dx_DGutDT1To6Nfeva69rxvU_jR1oTTWqSUGmi18Z5aBH8VL2IO5CTVNg-h_kF9W7sGwXTt32vdf6mgEn5-dDxg72BCHUkyQlpAOMjVLKQoBeT_sGWOQB0FlEeZTjBwKUi5313XadVqKdpi50F-Ecf0_LhIvCsKlU81XJ557c0U071EYJXDA9ON50SCWeikwlwJrkxPCNzrxpqmRjhBYq-Vtw0xZUf-uz7iGRL8z3e8DhwacjMtCaC6O18IZOO2dEJIIyyrcseWbR7yFZseD0iSiLg009pXPZhPS3Mf-vQpCX3eXmxD5IUZ429VawU597uztwQCxA3TVgIgllr16m4JHeOAvsojOjy4b0rXNf1CJ5e3rftMNkEuKxPEntKdhTD0loe0YeDvCSX92OJuEFnBMaFxZSx_Ycf3lDpjlpuUAE36EhikuAdCEAbpauw2vkOfcBKkIiaBuhep3CRN2WhGuKxGewk33yBzocJtX6TApa96Cen9QzqknjQ4C7RrwWut-jKV7xJKYLr9lSC8NrWM1yq-z0pntyEUaukPbCXID7qTEAKcRusKXP7PjpD13igQbWK721VuiVgunW_raZmEub86RUFyeKxfO6O1RcSYeHPT3nG-0NhWGZl_v2CoBeOE_AcLCZJcRrz9fTbVimYJL-kZJYpnOEh6Ok_YfCiBTEz6qaKosOyQuOjWFXihH5Xx_O20CoxDhRKUNTwz6P870BCPoLFlrpHWutt5RNUBXwVAn0RvMiCPsFW3GSSB6B8sA6WrYwDoc41Y5aIVaimX3OgrGNXYAOf-7JbMqpc7nXPYSOEwIoLEQLVcSXW5A89OsVHh08umGxyv9HhYVBr91ciY9XrPqqSbnSP-7t08BJS7FR9Ds259B6czfcvSszw6gyc1NGB4eMuzS_CiyPNaoyAF7JEqQ45Tmx5HXAvj-iDeJeHp4sqhQQVDZYw6sWp5bL4bCZi1FW3Tk-l9dlF-bRFnNkbujnwVvkCT5fVqPkG4hlNbN_0BTpgttN69bCUUhCzOFoZP0dceeQb4egIptVmWh7VSrxrLFRrHubh26MOX45ZQCiHzOUFV8LmmU5rwryojtohWkJDu_UNq3XuBBvsESk2IuIbmIZkQBQG8KRfWhqwuW0dURwYLDuUs5kC7p2evURRigZ9H1T2W8lU3gwBkH_0yC0ZawMCfIUV7tIpiYawOuIz6st0knFvmj0-u6swOyXcHLv4PzMLLvSKhCqWQPPgziLOJR_FCJnaj7wo2e02EQgIBIk2w_P6cPKQ77-MV_Xjm2pAVYx40fnqAvnOm9KWF7-gZMMZuNF5S1PNyRU-otyJHakt_g0VwQSvb6C7XRSBnlunocdVcO5WOroD06ouQhy5VoSZ-s67cNswHlwV_BCE-E6PnPZWnyMCjhnoGICCeQhaYnjYZ_G272lkzxYaCMUiPciFmxzXHVczRC7zNpdWaYsOSAFdj4S_hU_PmBzOEsK1fVoeAw94ND0J2yLgNZjmpH0SZITz-k2tFrfwcJ0VZYp-WbVuh7sUPqbzwuK5Zn675bBIZVXpIBJjelTYobR4ur_iXnjxwOud3d9cYfbxrQfypZn504xzE42s9cXw8Qxb8QDj0MfxprroYiLW-fZBqRBPqNBcSQnUDN1hMsx7liHNaaQapYH3QdnNnFN3Jtad_CDilsl5SIRzdKHy5MiifYYb2GRZaqnpUumFFDjlv6srF9jDQm4PaIcwHYYvzjzIRfop42t-jXvkUMUemV-Cn7F8ITokIXXtDQ67p0-GFXl9joQZkSICzi5q7uXKyQ9N9eZrWtovlAiqNOccVX1z11gldxweGo9irkfjyDudoFAdVBEI3CCZzC5VlIrh_oIDFU9mp9jZI-jWKDIRY9GtuLN8UKfHj7Az7N9NLG04vAip5kZjQVTv0Xxj5LE0-qaWKnPh07COtN4oXrceTV5Br_isA47nZKPC8hpK3RAr1l-7ostBRpo6dR1BHTylF6oGnAljnmlG_scWnBlOBqdxJuITm4-VcrXseRg7L0DTQMYPsvIb-w64e7jWWExj0Dmqp3P-BktbcW0dysMrFsu1IUBJffDiglyEfIggYkHGlEr4yC_WmVQW0u0_tx8nUc-J0GdV0obMfcQT_mc-6jiqUpb5DpDNnll93QT7-HoPHVT1DjuCudMAYBxWM9srSp-5D7pPT94g7gw0mDWq0lvdVRAz7F4IkfdRLsOMPgeOGOioqBxQhz_bdcfREGZQsRIiBV327FwJ8SPF7vV0Tl2d9rA_lEDTV3h8hGpEawRoKYe1CAxTl6f9DBNhfT6xgW5JmIe6oV-e2W9Jr7lEyd87bdm5OMdYwR4eydfjsdeoZohlc37A1Vl8MKNx-9DrXJhciwBwEQ9IFi62A54FhvQ3-Rip-4pumzdqSJV6f8se5anwljZoFTV5hayuqseFHiSZBeB53HxDp1Y8GipLqG_K7P3U8wPprwjHxL9fllfnFivj71QMIS2_-sBaovATHwn8kq-VKzkEvX4O5n91JuHGxAlIWzZqOVSd4lLbI5BhmOFGrGPNw_7Uf1K9Qlfq92WFomVW7znyT-RIXcJ_PuarK4EaPTS2XblkL-Klvp9sLn6xNDrkCwC3G-WSQnMmh9GRZkIFS8IjJZBCGWD4NbQpR-mOj7LW1vThOgZaRksV6A2v-Y84MtYtituxkCQh_DGXEp2l6QJUFYSoXWe86vxtGUfeTCbjAWdkUIS685U-ywM"
+  }
+}
