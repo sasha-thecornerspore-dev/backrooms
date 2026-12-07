@@ -336,7 +336,7 @@ describe('the veil', () => {
 describe('the wiring', () => {
   const game = readFileSync(new URL('../src/renderer/game.js', import.meta.url), 'utf8')
   it('initGame holds a start on the block, fresh (the front door) or resumed (CONTINUE), before anything of the game is made, and lifts the veil once the loop runs', () => {
-    expect(game).toMatch(/const base = await loadConfig\(\)\r?\n\s*runStarted = true[^\n]*\r?\n(\s*\/\/[^\n]*\r?\n)*\s*const heldDark = \(resume \? resumeLevel\(resume\) : entryLevel\(\{ online: !!mpClient, frontDoor \}\)\) === BLOCK\r?\n\s*&& await holdForTiles\(levelConfig\(base, BLOCK\), typeof document !== 'undefined' \? document\.getElementById\('fade'\) : null\)/)
+    expect(game).toMatch(/const base = await loadConfig\(\)\r?\n\s*runStarted = true[^\n]*\r?\n(?:[ \t]*\/\/[^\r\n]*\r?\n)*\s*const heldDark = \(resume \? resumeLevel\(resume\) : entryLevel\(\{ online: !!mpClient, frontDoor \}\)\) === BLOCK\r?\n\s*&& await holdForTiles\(levelConfig\(base, BLOCK\), typeof document !== 'undefined' \? document\.getElementById\('fade'\) : null\)/)
     // the boot builds the very level that was held for (applyResume reads resumeLevel; a fresh start builds entryLevel(...))
     expect(game).toContain('buildLevel(entryLevel({ online: !!mpClient, frontDoor }))')
     expect(game).toMatch(/\n  requestAnimationFrame\(loop\)\r?\n  if \(heldDark\) fader\.lift\(\)/)
